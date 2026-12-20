@@ -57,13 +57,10 @@ Ao longo do desafio serão explorados conceitos como:
 python-25-days-logic/
 
 │
-├── dia01/
+├── dia01-nome_do_desafio/
 │   ├── README.md
 │   └── resolucao.py
 │
-├── dia02/
-│   ├── README.md
-│   └── resolucao.py
 │
 └── ...
 ```
