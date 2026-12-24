@@ -1,21 +1,21 @@
 def parenteses_balanceados(texto):
-    dl = "".join(
+    delimitadores = "".join(
         c
         for c in texto
         if c in "()[]{}"
     )
 
     while True:
-        tamanho_anterior = len(dl)
+        tamanho_anterior = len(delimitadores)
 
-        dl = dl.replace("()", "")
-        dl = dl.replace("[]", "")
-        dl = dl.replace("{}", "")
+        delimitadores = delimitadores.replace("()", "")
+        delimitadores = delimitadores.replace("[]", "")
+        delimitadores = delimitadores.replace("{}", "")
 
-        if len(dl) == tamanho_anterior:
+        if len(delimitadores) == tamanho_anterior:
             break
 
-    return len(dl) == 0
+    return len(delimitadores) == 0
 
 
 print(parenteses_balanceados("()"))  # True
