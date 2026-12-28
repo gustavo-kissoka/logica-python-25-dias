@@ -38,3 +38,7 @@ print(elementos_comuns([], ["a"]))
 
 print(elementos_comuns(["c", "a", "b"], ["b", "a"]))
 # ["a", "b"]
+
+# com elementos identicos nas duas listas
+print(elementos_comuns(["a"], ["a", "a"]))
+# [a]
